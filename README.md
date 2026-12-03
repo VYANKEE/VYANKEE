@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:1e3a8a,100:0ea5e9&height=210&section=header&text=Vyankatesh%20Kulkarni&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Software%20%26%20AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20Applied%20ML%20%C2%B7%20Backend%20Systems&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Vyankatesh Kulkarni - Software and AI Engineer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:1e3a8a,100:0ea5e9&height=210&section=header&text=Vyankatesh%20Kulkarni&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Software%20and%20AI%20Engineer%20%C2%B7%20Agentic%20AI%20%C2%B7%20Applied%20ML%20%C2%B7%20Backend%20Systems&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Vyankatesh Kulkarni - Software and AI Engineer"/>
 </p>
 
 <p align="center">
